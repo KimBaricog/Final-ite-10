@@ -1,0 +1,228 @@
+.hero {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  min-height: calc(100vh - 77px);
+}
+
+.hero-copy {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.hero-copy h1 {
+  max-width: 440px;
+  margin: 0 0 8px;
+  font-size: 45px;
+  line-height: 1.25;
+}
+
+.hero-copy h1 span {
+  color: #b94f10;
+}
+
+.hero-copy p {
+  max-width: 390px;
+  color: #68788c;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 36px;
+}
+
+.button {
+  display: inline-block;
+  min-width: 153px;
+  padding: 13px 18px;
+  border: 1px solid #003300;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button-primary {
+  background: #003300;
+  color: #fff;
+}
+
+.button-secondary {
+  background: transparent;
+  color: #003300;
+}
+
+.top-picks {
+  width: 50%;
+
+  padding: 23px 24px 42px;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 12px 36px rgba(21, 32, 43, 0.14);
+}
+
+.top-picks h2 {
+  margin: 0 0 8px;
+  color: #68788c;
+  font-size: 20px;
+}
+
+.tool-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tool-card {
+  display: flex;
+  align-items: center;
+  min-height: 65px;
+  padding: 8px;
+  border: 1px solid #788697;
+  border-radius: 6px;
+}
+
+.tool-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 40px;
+  border-radius: 11px;
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.chatgpt-icon {
+  background: #526cff;
+}
+
+.canva-icon {
+  background: #2fb7f5;
+}
+
+.claude-icon {
+  background: #ff8746;
+}
+
+.tool-info {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding-left: 6px;
+}
+
+.tool-info strong {
+  color: #090d12;
+  font-size: 16px;
+}
+
+.tool-info > span {
+  color: #68788c;
+  font-size: 11px;
+}
+
+.tool-badge {
+  margin-left: auto;
+  min-width: 69px;
+  padding: 5px 12px;
+  border: 1.5px solid #111;
+  border-radius: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.badge-free {
+  background: #d3ded5;
+  color: #003300;
+}
+
+.badge-premium {
+  border-color: #e85d13;
+  background: #fff4ef;
+  color: #ed6a29;
+}
+
+@media (max-width: 800px) {
+  .hero {
+    gap: 36px;
+    padding-right: 28px;
+    padding-left: 28px;
+  }
+
+  .top-picks {
+    width: 360px;
+  }
+
+  .hero-copy h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 38px;
+    min-height: auto;
+    padding: 54px 22px;
+  }
+
+  .hero-copy,
+  .top-picks {
+    width: 100%;
+  }
+
+  .hero-copy h1 {
+    font-size: 30px;
+  }
+
+  .hero-actions {
+    margin-top: 24px;
+  }
+
+  .top-picks {
+    padding: 22px 18px 26px;
+  }
+}
+
+@media (max-width: 380px) {
+  .tool-card {
+    padding: 7px;
+  }
+
+  .tool-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .tool-info strong {
+    font-size: 14px;
+  }
+
+  .tool-info > span {
+    font-size: 10px;
+  }
+
+  .tool-badge {
+    min-width: 60px;
+    padding: 5px 8px;
+    font-size: 11px;
+  }
+}

@@ -27,7 +27,7 @@
 .hero-copy p {
   max-width: 390px;
   color: #68788c;
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1.45;
 }
 
@@ -72,7 +72,7 @@
 
 .top-picks h2 {
   margin: 0 0 8px;
-  color: #68788c;
+  color: #000000;
   font-size: 20px;
 }
 

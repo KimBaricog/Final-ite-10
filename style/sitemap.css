@@ -65,7 +65,7 @@ a.node:hover {
   color: #5a6673;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 767px) {
   .sitemap {
     padding: 32px 22px 48px;
   }

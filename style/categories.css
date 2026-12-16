@@ -215,7 +215,7 @@
   margin: 4px 0;
 }
 
-@media (max-width: 1024px) {
+@media (max-width: 1279px) {
   .categories {
     padding: 20px 40px;
   }
@@ -239,7 +239,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 767px) {
   .categories {
     padding: 20px 16px;
   }

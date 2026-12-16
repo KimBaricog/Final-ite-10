@@ -23,7 +23,7 @@
   line-height: 1;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 767px) {
   .site-header {
     height: 70px;
     padding: 0 22px;

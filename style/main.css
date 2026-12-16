@@ -226,3 +226,12 @@
     font-size: 11px;
   }
 }
+
+.explore-more {
+  margin-top: 20px;
+  text-align: center;
+}
+.explore-more a {
+  color: #788697;
+  text-decoration: underline;
+}

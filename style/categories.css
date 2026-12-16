@@ -131,7 +131,6 @@
   gap: 40px;
 }
 
-/* Brand and description */
 .footer-about {
   flex: 2;
   min-width: 240px;
@@ -146,7 +145,6 @@
   line-height: 1.6;
 }
 
-/* Link columns */
 .footer-links {
   flex: 1;
   min-width: 150px;
@@ -180,7 +178,6 @@
   outline-offset: 2px;
 }
 
-/* Bottom bar */
 .footer-bottom {
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   padding: 16px 50px;

@@ -65,6 +65,7 @@
   margin-bottom: 30px;
 }
 .boxes {
+  position: relative;
   width: 30%;
   height: auto;
   padding: 10px 10px;
@@ -80,6 +81,31 @@
 }
 .boxes span {
   color: #68788c;
+}
+.boxes .price-tag {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 10px;
+  border: 1.5px solid;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.boxes .price-free {
+  border-color: #003300;
+  background-color: #d3ded5;
+  color: #003300;
+}
+.boxes .price-pro {
+  border-color: #e85d13;
+  background-color: #fff4ef;
+  color: #ed6a29;
+}
+.boxes .price-paid {
+  border-color: #c62828;
+  background-color: #fdecea;
+  color: #c62828;
 }
 .boxes p {
   font-size: 1.3rem;
